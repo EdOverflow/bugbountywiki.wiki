@@ -1,4 +1,4 @@
-### Secret token leakage
+## Secret token leakage
 
 Webpage that has this code where `token` contains a secret token or access code:
 
@@ -7,7 +7,7 @@ var token = "secret";
 window.opener.postMessage(token, '*');
 ```
 
-Because there're no origin checks and they're sending the value of `token` wherever `window.opener` points to, the value could be leaked by opening the victim webpage from attackers domain and listening for events on the attacker's side:
+Since there are no origin checks and the page is sending the value of `token` wherever `window.opener` points to, the value could be leaked to an attacker's host by opening the target page and listening for events on the attacker's side:
 
 ```html
 <html>
@@ -32,9 +32,9 @@ Because there're no origin checks and they're sending the value of `token` where
 
 ```
 
-### XSS via postMessage
+## XSS via postMessage
 
-Let's suppose that the page renders JSON encoded received messages content in an HTML attribute context. For example message `{"origin": "hello"}` turns into `<a href="hello">Go to previous page</a>`, then the exploit would be:
+Let's suppose that the page renders JSON encoded received messages content in an HTML attribute context. For example message, `{"origin": "hello"}` turns into `<a href="hello">Go to previous page</a>`, then the exploit would be:
 
 ```html
 <a href="#" onclick="xss()">click me</a>
