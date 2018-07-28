@@ -1,0 +1,1 @@
+The _Bug Bounty Wiki_, a place to share sample proof of concepts that bug bounty hunters can use to demonstrate the impact of a vulnerability.
