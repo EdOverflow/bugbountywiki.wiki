@@ -1,5 +1,4 @@
-# Jinja 2 Template Injection
-
+# Jinja 2 
 Characteristic payload
 ```
 {{'7' * 7}}
@@ -18,7 +17,7 @@ Renders as:
 ```
 -------------------------------------------------------------------
 
-# Twig Template Injection
+# Twig 
 
 Characteristic payload
 ```
