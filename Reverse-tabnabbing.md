@@ -1,4 +1,4 @@
-## Reverse tabnabbing
+## Redirecting to a fake 404 page
 
 The new tab displays a 404 page which increases the likelihood that the victim will return to the previous tab. While the victim visits the page containing the code below, the initial tab will be redirected to https://evil.com/login.html.
 
