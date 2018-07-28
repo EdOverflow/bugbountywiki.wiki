@@ -103,7 +103,7 @@ https://jsfiddle.net/w493nnp9/18/
 </html>
 ```
 
-Credit to [@d0nutptr](https://gist.github.com/d0nutptr/) for this PoC.
+Credit to [@d0nut](https://medium.com/@d0nut/exfiltration-via-css-injection-4e999f63097d) for this PoC.
 
 This PoC guesses the CSRF token by abusing CSS selectors, it's possible to give an input element with a specific value different styling.
 
