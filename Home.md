@@ -5,7 +5,6 @@
 <h3>Bug Bounty Wiki</h3>
 </div>
 <br/>
-<br/>
 
 Welcome to the _Bug Bounty Wiki_! _Bug Bounty Wiki_ is a place to share proof of concepts that help bug bounty hunters to demonstrate the impact of common web security vulnerabilities.
 
