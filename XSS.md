@@ -56,9 +56,9 @@ Since the form is located on the same page thanks to XSS, some password managers
 
 ```html
 <form action="https://example.com" method="POST">
-	<input type="text" name="username" value="">
-	<input type="password" name="password" value="">
-	<input type="submit" value="Submit">
+   <input type="text" name="username" value="">
+   <input type="password" name="password" value="">
+   <input type="submit" value="Submit">
 </form>
 ```
 
