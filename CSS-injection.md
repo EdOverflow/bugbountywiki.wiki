@@ -8,7 +8,7 @@
 </html>
 ```
 
-Shows a basic auth login prompt, this could be used to trick the user into giving his/her password.
+The code shows a basic auth login prompt, this could be used to trick the user into to disclosing their password.
 
 You can do this on your own website by returning a 401 response and the `WWW-Authenticate` header. Here is an example written in PHP:
 
@@ -21,6 +21,7 @@ You can do this on your own website by returning a 401 response and the `WWW-Aut
 ```
 
 Live demo (only works in Safari and IE):
+
 https://jsfiddle.net/w493nnp9/18/
 
 ## Data Exfiltration
@@ -105,9 +106,7 @@ https://jsfiddle.net/w493nnp9/18/
 
 Credits to [@d0nut](https://medium.com/@d0nut/exfiltration-via-css-injection-4e999f63097d) for this PoC.
 
-This PoC guesses the CSRF token by abusing CSS selectors, it's possible to give an input element with a specific value different styling.
-
-Example:
+This proof of concept guesses the CSRF token by abusing CSS selectors, it is possible to give an input element with a specific value different styling.
 
 ```html
 <html>
@@ -136,6 +135,7 @@ Example:
 ```
 
 ## GET-based CSRF
+
 ```html
 <html>
    <body>
