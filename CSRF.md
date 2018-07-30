@@ -21,9 +21,9 @@
 </html>
 ```
 
-## Exploit Flash based CSRF vulnerability for submitting JSON formatted data
+## Exploit Flash-based CSRF vulnerability for submitting JSON formatted data
 
-_Note: Make sure to clone https://github.com/sp1d3r/swf_json_csrf/ in root of your website._
+Make sure to clone https://github.com/sp1d3r/swf_json_csrf/ in root directory of your website.
 
 ```html
 <!DOCTYPE html>
