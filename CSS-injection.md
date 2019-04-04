@@ -20,7 +20,7 @@ You can do this on your own website by returning a 401 response and the `WWW-Aut
 ?>
 ```
 
-Live demo (only works in Safari and IE):
+Live demo (only works in Safari and IE(11 or less)):
 
 https://jsfiddle.net/w493nnp9/18/
 
@@ -145,3 +145,6 @@ This proof of concept guesses the CSRF token by abusing CSS selectors, it is pos
 ```
 
 GET-based CSRF is possible if the CSRF token is stored inside a cookie because images send cookies with the request.
+
+## XSS in Internet Explorer
+Read up all about it in here: https://blog.innerht.ml/cascading-style-scripting/ but in summary, you can achieve XSS in IE <= 10 quite easily and with a bit of luck also in IE 11.
