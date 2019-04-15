@@ -10,3 +10,5 @@ If secrets or session data is stored in JSONP format, one can leak the data cros
 </script>
 <script src="https://example.com/?jsonp=data" type="text/javascript"></script>
 ```
+
+really?
