@@ -1,5 +1,6 @@
 ## GET-based CORS request
 
+
 ```html
 <!DOCTYPE HTML>
 <html>
